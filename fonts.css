@@ -1,6 +1,7 @@
 @font-face {
-    font-family: 'NauryzRedKeds';
-    src: url('./NauryzRedKeds.woff') format('woff');
-    font-weight: normal;
-    font-style: normal;
+  font-family: 'NauryzRedKeds';
+  src: url('NauryzRedKeds.woff') format('woff'),
+       url('NauryzRedKeds.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
 }
